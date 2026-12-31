@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.12.1](https://github.com/maltzsama/baleia-trino-catalog-store/compare/v0.12.0...v0.12.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **opa:** ask the hosted allow once per FilterColumns column ([d9e802e](https://github.com/maltzsama/baleia-trino-catalog-store/commit/d9e802e4e575e4d739de05556e58aaf038dd3f1f))
+* **opa:** dispatch catalog session-property requests to hosted Rego ([03760bc](https://github.com/maltzsama/baleia-trino-catalog-store/commit/03760bc6bda93004f2a6b0eb1e3393dedec53f63))
+
 ## [0.12.0](https://github.com/maltzsama/baleia-trino-catalog-store/compare/v0.11.0...v0.12.0) (2026-12-31)
 
 
