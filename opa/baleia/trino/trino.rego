@@ -36,13 +36,13 @@ request_catalogs contains name if {
 }
 
 request_catalogs contains name if {
-	some field in ["table", "column", "schema", "function", "view"]
+	some field in ["table", "column", "schema", "function", "view", "catalogSessionProperty"]
 	name := input.action.resource[field].catalogName
 }
 
 request_catalogs contains name if {
 	some resource in input.action.filterResources
-	some field in ["table", "column", "schema", "function", "view"]
+	some field in ["table", "column", "schema", "function", "view", "catalogSessionProperty"]
 	name := resource[field].catalogName
 }
 
@@ -74,7 +74,7 @@ rego_denies if {
 # catalog's allow is asked with the resource as the action's resource.
 rego_resource_denies(resource) if {
 	not core.trusted(identity)
-	some field in ["table", "column", "schema", "function", "view"]
+	some field in ["table", "column", "schema", "function", "view", "catalogSessionProperty"]
 	catalog := resource[field].catalogName
 	rego_has_allow(catalog)
 	suffix := rego_package(catalog)
@@ -84,7 +84,7 @@ rego_resource_denies(resource) if {
 
 rego_resource_denies(resource) if {
 	not core.trusted(identity)
-	some field in ["table", "column", "schema", "function", "view"]
+	some field in ["table", "column", "schema", "function", "view", "catalogSessionProperty"]
 	catalog := resource[field].catalogName
 	rego_has_allow(catalog)
 	suffix := rego_package(catalog)
