@@ -146,4 +146,3 @@ test_hosted_rego_filter_columns_asks_per_column if {
 		with data.baleia_deployment as deployment
 		with data.catalogs as hosted_catalogs
 }
-
