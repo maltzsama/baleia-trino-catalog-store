@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.12.2](https://github.com/maltzsama/baleia-trino-catalog-store/compare/v0.12.1...v0.12.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **config:** copy Duration values on get and set ([88eb511](https://github.com/maltzsama/baleia-trino-catalog-store/commit/88eb5114e26c936c1c0e1a1990e8bed7a9422522))
+
 ## [0.12.1](https://github.com/maltzsama/baleia-trino-catalog-store/compare/v0.12.0...v0.12.1) (2026-12-31)
 
 
