@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.12.0](https://github.com/maltzsama/baleia-trino-catalog-store/compare/v0.11.0...v0.12.0) (2026-12-31)
+
+
+### Features
+
+* **opa:** answer hosted Rego catalogs from the bundle ([2b626e1](https://github.com/maltzsama/baleia-trino-catalog-store/commit/2b626e10d6d0584ed4f3014fae8a20af1f7c4087))
+
 ## [0.11.0](https://github.com/maltzsama/baleia-trino-catalog-store/compare/v0.10.2...v0.11.0) (2026-11-25)
 
 
