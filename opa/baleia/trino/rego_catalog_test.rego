@@ -132,3 +132,18 @@ test_hosted_rego_catalog_session_property_is_consulted if {
 		with data.catalogs as hosted_catalogs
 }
 
+# FilterColumns asks the catalog's allow once per column: a hosted catalog whose
+# allow is true keeps every column.
+test_hosted_rego_filter_columns_asks_per_column if {
+	filtercols := {
+		"context": {"identity": {"user": "u_ana"}},
+		"action": {"operation": "FilterColumns", "filterResources": [{"table": {
+			"catalogName": "lake", "schemaName": "sales", "tableName": "orders", "columns": ["id", "email"],
+		}}]},
+	}
+	trino.batch == {0, 1} with input as filtercols
+		with data.baleia.bundle as hosted_bundle
+		with data.baleia_deployment as deployment
+		with data.catalogs as hosted_catalogs
+}
+

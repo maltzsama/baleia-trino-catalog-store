@@ -165,8 +165,9 @@ batch contains index if {
 batch contains index if {
 	core.allow(identity)
 	input.action.operation == "FilterColumns"
-	some index, _ in input.action.filterResources[0].table.columns
-	not rego_resource_denies(input.action.filterResources[0])
+	some index, column in input.action.filterResources[0].table.columns
+	singleton := {"table": object.union(input.action.filterResources[0].table, {"columns": [column]})}
+	not rego_resource_denies(singleton)
 }
 
 table_of(resource) := {
